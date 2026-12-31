@@ -667,19 +667,19 @@
                     </div>
                 </div>
 
-                <!-- Project 9: OPTIMA Treatment Production & MySQL Migration -->
-                <div class="project-card group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-category="web">
+                <!-- Project 9: OPTIMA TREATMENT Dashboard & MySQL Engine -->
+                <div class="project-card group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-category="web andon">
                     <div>
                         <div class="relative h-48 overflow-hidden bg-slate-900 cursor-pointer" onclick="openProjectModal(9)">
-                            <img src="assets/projects/dashboard_optima_treatment.png" alt="OPTIMA Treatment Dashboard & MySQL Schema" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+                            <img src="assets/projects/dashboard_optima_treatment.png" alt="OPTIMA TREATMENT - Output Production Treatment Integrated Monitoring Application" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
                             <div class="absolute inset-0 bg-gradient-to-t from-navy-950/60 via-transparent to-navy-950/20 pointer-events-none"></div>
-                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-navy-900/90 text-gold-400 text-xs font-bold backdrop-blur-md shadow">Backend &amp; Database</span>
-                            <span class="absolute bottom-2.5 right-3 px-2.5 py-0.5 rounded-md bg-navy-950/80 text-white text-[10px] font-mono backdrop-blur-sm">Dashboard &amp; DB</span>
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-navy-900/90 text-gold-400 text-xs font-bold backdrop-blur-md shadow">Enterprise Dashboard</span>
+                            <span class="absolute bottom-2.5 right-3 px-2.5 py-0.5 rounded-md bg-navy-950/80 text-white text-[10px] font-mono backdrop-blur-sm">Web UI Preview</span>
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-navy-900 mb-2">OPTIMA Treatment &amp; MySQL Migration Engine</h3>
-                            <p class="text-slate-600 text-sm mb-4 leading-relaxed" data-id="Arsitektur database MySQL &amp; engine migrasi JSON untuk OPTIMA Treatment Dashboard (Screen Printing, Embroidery, Emboss, Cutting) lengkap dengan master target, hourly matrix overrides, riwayat audit, dan tracking B/C Grade." data-en="MySQL relational schema and JSON migration engine for the OPTIMA Treatment Dashboard (Screen Printing, Embroidery, Emboss, Cutting), featuring hourly targets, matrix cell overrides, audit history, and B/C Grade tracking.">
-                                Arsitektur database MySQL &amp; engine migrasi JSON untuk OPTIMA Treatment Dashboard (Screen Printing, Embroidery, Emboss, Cutting) lengkap dengan master target, hourly matrix overrides, riwayat audit, dan tracking B/C Grade.
+                            <h3 class="text-xl font-bold text-navy-900 mb-2">OPTIMA TREATMENT – Integrated Monitoring App</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed" data-id="Aplikasi web monitoring produksi terintegrasi untuk departemen Treatment (Screen Printing, Emboss, Embroidery, Cutting) lengkap dengan Hourly Production Matrix, tracking B/C Grade, manajemen SOP/Target Master, Chart.js, export Excel, serta migrasi MySQL." data-en="Integrated production monitoring web app for the Treatment department (Screen Printing, Emboss, Embroidery, Cutting) featuring an Hourly Production Matrix, B/C Grade QC tracking, SOP &amp; Target Master management, Chart.js analytics, Excel export, and MySQL migration.">
+                                Aplikasi web monitoring produksi terintegrasi untuk departemen Treatment (Screen Printing, Emboss, Embroidery, Cutting) lengkap dengan Hourly Production Matrix, tracking B/C Grade, manajemen SOP/Target Master, Chart.js, export Excel, serta migrasi MySQL.
                             </p>
                         </div>
                     </div>
@@ -1682,16 +1682,16 @@
                 }
             },
             9: {
-                title: { id: "OPTIMA Treatment Production & MySQL Migration Engine", en: "OPTIMA Treatment Production & MySQL Migration Engine" },
-                category: { id: "Backend Architecture & Production Database", en: "Backend Architecture & Production Database" },
+                title: { id: "OPTIMA TREATMENT – Output Production Integrated Monitoring App", en: "OPTIMA TREATMENT – Output Production Integrated Monitoring App" },
+                category: { id: "Enterprise Production Dashboard, QMS & MySQL", en: "Enterprise Production Dashboard, QMS & MySQL" },
                 description: {
-                    id: "Perancangan skema database relasional MySQL (InnoDB) dan engine penyimpanan Python multi-thread untuk OPTIMA Treatment Dashboard yang memantau proses Screen Printing, Embroidery, Emboss, dan Cutting. Mencakup tabel master target (cycle time & output/jam per model/komponen), matrix overrides untuk edit sel produksi per jam, audit trail riwayat edit/revert, pencatatan cacat B/C Grade, cache sinkronisasi Google Sheets, serta skrip migrasi otomatis dari file JSON ke MySQL.",
-                    en: "Relational MySQL (InnoDB) schema design and multi-threaded Python storage engine for the OPTIMA Treatment Dashboard covering Screen Printing, Embroidery, Emboss, and Cutting operations. Features master target tables (cycle time & hourly output per model/component), hourly matrix cell overrides with full edit/revert audit trails, B/C Grade defect tracking, Google Sheets sync caching, and automated JSON-to-MySQL migration."
+                    id: "Aplikasi web monitoring produksi terintegrasi (OPTIMA TREATMENT) untuk seluruh proses Departemen Treatment — Screen Printing, Emboss, Embroidery, dan Cutting (Beam & Swing Arm). Dilengkapi Live Sync Google Sheets via Python Proxy Server berkecepatan tinggi, 4 Kartu KPI, Hourly Production Matrix interaktif (H1–10+) dengan edit sel ber-PIN & audit trail Riwayat Edit, pemantauan kualitas B Grade & C Grade, grafik analitik Chart.js (Hours/Daily/Weekly/Monthly & per Model), manajemen Master Target & dokumen STANDARD (PPIC, LEAN, Development, SOP PDF), ekspor Excel multi-sheet (SheetJS), serta dukungan skema & migrasi database MySQL.",
+                    en: "Integrated production monitoring web application (OPTIMA TREATMENT) covering all Treatment Department processes — Screen Printing, Emboss, Embroidery, and Cutting (Beam & Swing Arm). Features high-speed Google Sheets live sync via a Python proxy server, 4 KPI cards, an interactive Hourly Production Matrix (H1–10+) with PIN-protected overrides and full edit/revert audit trail, B/C Grade QC tracking, Chart.js trend analytics, Target Master & STANDARD PDF document management (PPIC, LEAN, Development, SOP), multi-sheet Excel export (SheetJS), plus MySQL relational database migration support."
                 },
-                tech: ["MySQL (InnoDB / UTF8MB4)", "Python (PyMySQL / MySQL Connector)", "JSON-to-MySQL Migration", "Audit History & Cell Overrides", "Google Sheets Sync Cache", "Production Cycle-Time Schema"],
+                tech: ["Python Proxy & API Server", "Tailwind CSS & JavaScript", "Chart.js & SheetJS (XLSX)", "Google Sheets Live Sync", "MySQL (InnoDB) & Audit Trail", "B/C Grade QC & SOP PDF Portal"],
                 impact: {
-                    id: "Meningkatkan performa akses data bersamaan (multi-user), keamanan histori revisi angka produksi, serta kesiapan integrasi skala pabrik untuk sistem OPTIMA.",
-                    en: "Enhances multi-user data concurrency, preserves full revision auditability of hourly production figures, and establishes factory-scale database reliability for OPTIMA."
+                    id: "Menyatukan pemantauan output produksi, kualitas B/C Grade, target standar, dan dokumen SOP lintas 4 proses Treatment dalam satu portal intranet real-time yang digunakan oleh Admin Produksi, Leader Line, QC, PPIC, dan LEAN.",
+                    en: "Unifies hourly production monitoring, B/C Grade quality tracking, target standards, and SOP documents across 4 Treatment processes in one real-time intranet portal used by Production, QC, PPIC, and LEAN teams."
                 }
             },
             11: {
